@@ -1,0 +1,9 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+jdk/
+jdk-21.tar.gz
+*.class
+*.jar
+.DS_Store
+.idea/
+*.iml
